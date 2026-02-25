@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A website to collect information from industry mentors, including personal details (name, contact, email), organization information (organization name, role), professional details (total experience), and document uploads (bank proof and PAN card)",
+  "architectural_notes": [
+    "Web-based mentor information collection system",
+    "Form-based data entry interface",
+    "File upload handling for document verification (bank proof, PAN card)"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-mentor-registration-form-with-input-fields-for-name-contact-number-email-address-organization-name-total-years-of-experience-and-role",
+      "title": "Create a mentor registration form with input fields for name, contact number, email address, organization name, total years of experience, and role",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-file-upload-inputs-to-the-mentor-form-for-bank-proof-document-and-pan-card-document",
+      "title": "Add file upload inputs to the mentor form for bank proof document and PAN card document",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-store-uploaded-bank-proof-and-pan-card-documents-as-base64-encoded-strings-in-the-backend-mentor-records",
+      "title": "Store uploaded bank proof and PAN card documents as base64-encoded strings in the backend mentor records",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-display-page-or-section-showing-all-registered-mentors-with-their-information-and-documents",
+      "title": "Create a display page or section showing all registered mentors with their information and documents",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-and-cohesive-visual-theme-using-warm-earth-tones-with-terracotta-and-sage-green-accents-clean-sans-serif-typography-and-card-based-layouts-with-subtle-shadows-for-a-trustworthy-corporate-aesthetic",
+      "title": "Design a professional and cohesive visual theme using warm earth tones with terracotta and sage green accents, clean sans-serif typography, and card-based layouts with subtle shadows for a trustworthy, corporate aesthetic",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create mentor information form with fields: name, contact, email, organization name, total experience, role",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add file upload capability for bank proof and PAN card documents",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Create a backend data model to store mentor information including name (text), contact (text), email (text), organization name (text), total experience (number), and role (text)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Create backend endpoints to add a new mentor and retrieve all mentors",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mentor Directory",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

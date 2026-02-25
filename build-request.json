@@ -1,0 +1,133 @@
+{
+  "kind": "build_request",
+  "title": "Create mentor information collection system",
+  "projectName": "Mentor Directory",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend data model to store mentor information including name (text), contact (text), email (text), organization name (text), total experience (number), and role (text)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Mentor record type includes all specified fields",
+        "Data can be stored and retrieved from the backend",
+        "Experience is stored as a numeric value"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create backend endpoints to add a new mentor and retrieve all mentors",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "addMentor function accepts mentor details and returns success confirmation",
+        "getMentors function returns array of all stored mentors",
+        "Functions are callable from the frontend"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a mentor registration form with input fields for name, contact number, email address, organization name, total years of experience, and role",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All six input fields are present and properly labeled",
+        "Form validates required fields before submission",
+        "Experience field only accepts numeric input",
+        "Email field validates email format"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add file upload inputs to the mentor form for bank proof document and PAN card document",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Two separate file upload inputs are present",
+        "File inputs are clearly labeled as 'Bank Proof' and 'PAN Card'",
+        "Users can select and upload document files",
+        "Accepted file formats include PDF and common image formats"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Store uploaded bank proof and PAN card documents as base64-encoded strings in the backend mentor records",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "File uploads are converted to base64 format in the frontend",
+        "Backend stores both document fields as text",
+        "Documents can be retrieved and displayed after storage"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a display page or section showing all registered mentors with their information and documents",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All mentor records are fetched and displayed",
+        "Each mentor card shows all information fields",
+        "Uploaded documents are viewable or downloadable",
+        "Layout presents information in an organized, readable format"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Design a professional and cohesive visual theme using warm earth tones with terracotta and sage green accents, clean sans-serif typography, and card-based layouts with subtle shadows for a trustworthy, corporate aesthetic",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color scheme uses terracotta and sage green consistently",
+        "Typography is clean and professional",
+        "Card-based layout is applied throughout the interface",
+        "Overall design conveys trust and professionalism"
+      ]
+    }
+  ],
+  "constraints": [
+    "All mentor data must be stored in the backend",
+    "File uploads must be handled as base64-encoded strings due to platform limitations",
+    "Use single-actor architecture for all backend logic"
+  ],
+  "nonGoals": [
+    "Real-time collaboration features",
+    "Email notifications to mentors",
+    "Integration with external databases",
+    "Advanced document verification systems",
+    "Multi-user authentication and role-based access"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that manages view state (form/list) and renders the Layout wrapper with appropriate child components.",
+  "frontend/src/components/Layout.tsx": "Application layout component with header navigation, footer with attribution, and responsive design using terracotta/sage green theme.",
+  "frontend/src/components/MentorForm.tsx": "Comprehensive mentor registration form with validation, file uploads for bank proof and PAN card, upload progress tracking, and success/error feedback with fixed TypeScript type casting for file byte conversion.",
+  "frontend/src/components/MentorList.tsx": "Displays all registered mentors in a responsive grid layout with loading and error states, showing empty state when no mentors exist.",
+  "frontend/src/components/MentorCard.tsx": "Individual mentor card component displaying all mentor information, verification documents with view/download functionality, and modal document viewer.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all mentors and adding new mentors with automatic cache invalidation.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring warm terracotta and sage green palette for both light and dark modes, with Inter font family.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom terracotta/sage green color tokens, enhanced shadows, custom border radius, and Inter font family."
+}

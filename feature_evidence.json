@@ -1,0 +1,105 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-mentor-registration-form-with-input-fields-for-name-contact-number-email-address-organization-name-total-years-of-experience-and-role",
+      "featureTitle": "Create a mentor registration form with input fields for name, contact number, email address, organization name, total years of experience, and role",
+      "files": [
+        "frontend/src/components/MentorForm.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-file-upload-inputs-to-the-mentor-form-for-bank-proof-document-and-pan-card-document",
+      "featureTitle": "Add file upload inputs to the mentor form for bank proof document and PAN card document",
+      "files": [
+        "frontend/src/components/MentorForm.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-store-uploaded-bank-proof-and-pan-card-documents-as-base64-encoded-strings-in-the-backend-mentor-records",
+      "featureTitle": "Store uploaded bank proof and PAN card documents as base64-encoded strings in the backend mentor records",
+      "files": [
+        "frontend/src/components/MentorForm.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-display-page-or-section-showing-all-registered-mentors-with-their-information-and-documents",
+      "featureTitle": "Create a display page or section showing all registered mentors with their information and documents",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/MentorCard.tsx",
+        "frontend/src/components/MentorList.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-professional-and-cohesive-visual-theme-using-warm-earth-tones-with-terracotta-and-sage-green-accents-clean-sans-serif-typography-and-card-based-layouts-with-subtle-shadows-for-a-trustworthy-corporate-aesthetic",
+      "featureTitle": "Design a professional and cohesive visual theme using warm earth tones with terracotta and sage green accents, clean sans-serif typography, and card-based layouts with subtle shadows for a trustworthy, corporate aesthetic",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

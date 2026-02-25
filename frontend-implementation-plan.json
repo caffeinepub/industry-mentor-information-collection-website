@@ -1,0 +1,121 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Mentor Directory - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-3",
+      "summary": "Create mentor registration form with all required input fields",
+      "acceptanceCriteria": [
+        "All six input fields are present and properly labeled",
+        "Form validates required fields before submission",
+        "Experience field only accepts numeric input",
+        "Email field validates email format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MentorForm.tsx",
+          "operation": "create",
+          "description": "Create a form component with input fields for name, contact number, email address, organization name, total years of experience, and role. Implement validation for required fields, numeric experience input, and email format. Use controlled components with React state for form data management."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add file upload inputs for bank proof and PAN card documents",
+      "acceptanceCriteria": [
+        "Two separate file upload inputs are present",
+        "File inputs are clearly labeled as 'Bank Proof' and 'PAN Card'",
+        "Users can select and upload document files",
+        "Accepted file formats include PDF and common image formats"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MentorForm.tsx",
+          "operation": "modify",
+          "description": "Add two file upload input fields labeled 'Bank Proof' and 'PAN Card' to the mentor form. Configure file inputs to accept PDF and common image formats (jpeg, jpg, png). Handle file selection events and store selected files in component state."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Convert uploaded documents to base64 and submit to backend",
+      "acceptanceCriteria": [
+        "File uploads are converted to base64 format in the frontend",
+        "Backend stores both document fields as text",
+        "Documents can be retrieved and displayed after storage"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/fileUtils.ts",
+          "operation": "create",
+          "description": "Create utility functions to convert File objects to base64-encoded strings and to convert base64 strings back to viewable formats. Include error handling for file reading operations."
+        },
+        {
+          "path": "frontend/src/components/MentorForm.tsx",
+          "operation": "modify",
+          "description": "Integrate file conversion utilities into the form submission handler. Convert uploaded bank proof and PAN card files to ExternalBlob instances using ExternalBlob.fromBytes() before calling the backend addMentor function. Use the blob-storage component to handle file uploads. Verify the component's usage instructions before implementing. Handle form submission with proper error handling and success feedback."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create display page showing all registered mentors with their information and documents",
+      "acceptanceCriteria": [
+        "All mentor records are fetched and displayed",
+        "Each mentor card shows all information fields",
+        "Uploaded documents are viewable or downloadable",
+        "Layout presents information in an organized, readable format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/MentorList.tsx",
+          "operation": "create",
+          "description": "Create a component that fetches all mentors using the getAllMentors backend function and displays them in a card-based layout. Each card should show name, contact, email, organization name, total experience, and role. Include document viewing functionality using ExternalBlob.getDirectURL() method from the blob-storage component for bank proof and PAN card. Verify the component's usage instructions before implementing. Handle loading and error states appropriately."
+        },
+        {
+          "path": "frontend/src/components/MentorCard.tsx",
+          "operation": "create",
+          "description": "Create a reusable card component to display individual mentor information. Include all mentor fields in an organized layout with clear labels. Add document preview or download links for bank proof and PAN card using the blob-storage component's ExternalBlob.getDirectURL() method. Verify the component's usage instructions before implementing. Apply card styling with subtle shadows as per design requirements."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the MentorList component into the application by adding it to the main App component with proper routing or conditional rendering so users can navigate to view all registered mentors."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Apply professional visual theme with warm earth tones and corporate aesthetic",
+      "acceptanceCriteria": [
+        "Color scheme uses terracotta and sage green consistently",
+        "Typography is clean and professional",
+        "Card-based layout is applied throughout the interface",
+        "Overall design conveys trust and professionalism"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind configuration to include custom colors for terracotta and sage green theme. Define color variables for primary (terracotta), secondary (sage green), and complementary shades. Ensure colors are consistently accessible throughout the application via Tailwind utility classes."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to establish clean sans-serif typography stack. Apply base font settings, set consistent spacing, and define CSS custom properties for the terracotta and sage green color palette. Include card shadow utilities for subtle elevation effects that convey trust and professionalism."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create a layout component that wraps the application content with consistent header, navigation, and container styling. Apply the warm earth tone color scheme to the header and navigation elements. Use the defined typography and ensure card-based content sections have proper spacing and shadows."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Integrate the Layout component as the root wrapper around the application content. Add navigation links or tabs to switch between the mentor registration form and mentor list views. Ensure the MentorForm component is properly wired into the application routing or conditional rendering for user access."
+        }
+      ]
+    }
+  ]
+}
